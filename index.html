@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Las Vegas - Restaurante & Bar em Cacuaco. Gastronomia, drinks, eventos, stand-up comedy, karaoke e música ao vivo.">
+    <title>Las Vegas - Restaurante & Bar | Cacuaco, Luanda</title>
+    <link rel="icon" type="image/png" href="Logo/2026, 03_52_13 PM.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="Logo/2026, 03_52_13 PM.png" sizes="16x16">
+    <link rel="apple-touch-icon" href="Logo/2026, 03_52_13 PM.png">
+    <link rel="manifest" href="data:application/json,{&quot;icons&quot;:[{&quot;src&quot;:&quot;Logo/2026, 03_52_13 PM.png&quot;,&quot;sizes&quot;:&quot;192x192&quot;,&quot;type&quot;:&quot;image/png&quot;,&quot;purpose&quot;:&quot;any maskable&quot;}]}">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#8B1E1E',
+                            dark: '#7A1717',
+                        },
+                        dark: {
+                            DEFAULT: '#111111',
+                            lighter: '#1A1A1A',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-dark text-white antialiased">
+    <!-- ============ HEADER / NAV ============ -->
+    <header id="inicio" class="fixed top-0 left-0 right-0 z-50 transition-colors duration-300 bg-dark/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-between h-16">
+
+                <!-- Logótipo -->
+                <a href="#inicio" class="flex items-center gap-2 shrink-0">
+                    <img src="Logo/2026, 03_52_13 PM.png" alt="Las Vegas Restaurante & Bar" class="h-10 w-auto">
+                    <div class="leading-tight hidden md:block">
+                        <span class="block font-bold tracking-wide">LAS VEGAS</span>
+                        <span class="block text-[10px] uppercase tracking-[0.2em] text-white/50">Restaurante & Bar</span>
+                    </div>
+                </a>
+
+<!-- Links desktop -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-white/70">
+                </nav>
+
+                <!-- CTA topo -->
+                <a href="https://wa.me/244976441600?text=Ol%C3%A1!%20Gostaria%20de%20obter%20informa%C3%A7%C3%B5es%20sobre%20reservas%20e%20pr%C3%B3ximos%20eventos%20no%20Las%20Vegas%20Restaurante%20%26%20Bar."
+                   target="_blank" rel="noopener"
+                   class="hidden md:inline-flex items-center gap-2 bg-primary hover:bg-primary-dark transition-colors px-5 py-2.5 rounded-full text-sm font-semibold">
+                    <!-- ícone WhatsApp -->
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7A9.82 9.82 0 0 0 12.04 2Zm0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.25 8.23a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23Zm-2.6 4.1c-.2 0-.52.07-.79.37s-.87.85-.87 2.07.89 2.4 1.02 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.21-.17-.44-.29s-1.47-.72-1.7-.81c-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.13-1.04-.39-1.98-1.23-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.09-.16.04-.31-.02-.43-.06-.12-.55-1.35-.76-1.84-.2-.48-.4-.42-.55-.42l-.47-.01Z"/></svg>
+                    Reservar Mesa via WhatsApp
+                </a>
+
+                <!-- Botão menu mobile -->
+                <button id="btn-menu" aria-label="Abrir menu" aria-expanded="false"
+                        class="md:hidden w-10 h-10 flex items-center justify-center rounded-lg border border-white/10">
+                    <span class="sr-only">Menu</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+                </button>
+            </div>
+        </div>
+
+<!-- Menu mobile -->
+        <nav id="menu-mobile" class="md:hidden hidden border-t border-white/5 bg-dark-lighter">
+            <div class="px-4 py-4 flex flex-col gap-1 text-sm font-medium">
+                <a href="https://wa.me/244976441600?text=Ol%C3%A1!%20Gostaria%20de%20obter%20informa%C3%A7%C3%B5es%20sobre%20reservas%20e%20pr%C3%B3ximos%20eventos%20no%20Las%20Vegas%20Restaurante%20%26%20Bar."
+                   target="_blank" rel="noopener"
+                   class="mt-2 inline-flex justify-center items-center gap-2 bg-primary px-5 py-3 rounded-full font-semibold">
+                    Reservar Mesa via WhatsApp
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <section class="relative min-h-[100svh] flex items-center overflow-hidden pt-24 pb-16">
+        <!-- fundo -->
+        <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,#3a0d0d_0%,#1a1010_45%,#111111_100%)]"></div>
+        <div class="absolute inset-0 -z-10 opacity-30"
+             style="background-image:radial-gradient(circle_at_1px_1px,rgba(255,255,255,.15)_1px,transparent_0);background-size:28px 28px"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 text-center">
+            <!-- selo -->
+            <span class="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-primary font-semibold border border-primary/40 rounded-full px-4 py-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Cacuaco · Luanda
+            </span>
+
+            <h1 class="mt-6 text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
+                O Melhor da <span class="text-primary">Gastronomia</span>, Drinks e
+                Entretenimento em Cacuaco
+            </h1>
+
+            <p class="mt-5 max-w-2xl mx-auto text-white/60 text-base sm:text-lg leading-relaxed">
+                Desfrute de pratos saborosos, ambiente acolhedor e as melhores noites de comédia,
+                música ao vivo e karaoke no Las Vegas.
+            </p>
+
+            <!-- CTAs -->
+            <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a href="https://wa.me/244976441600?text=Ol%C3%A1!%20Gostaria%20de%20obter%20informa%C3%A7%C3%B5es%20sobre%20reservas%20e%20pr%C3%B3ximos%20eventos%20no%20Las%20Vegas%20Restaurante%20%26%20Bar."
+                   target="_blank" rel="noopener"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark transition-colors px-7 py-4 rounded-full font-semibold shadow-lg shadow-primary/25">
+                    Reservar Mesa
+                </a>
+                <a href="#eventos"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-white/15 hover:bg-white/5 transition-colors px-7 py-4 rounded-full font-semibold">
+                    Ver Próximos Eventos
+                </a>
+            </div>
+
+            <!-- dados rápidos -->
+            <div class="mt-14 grid grid-cols-3 max-w-3xl mx-auto gap-3 sm:gap-6">
+                <div class="rounded-xl border border-white/5 bg-white/[0.03] px-3 py-4">
+                    <p class="text-primary text-xl sm:text-2xl font-bold">10h–01h</p>
+                    <p class="text-[10px] sm:text-xs uppercase tracking-wider text-white/45 mt-1">FDS até à 01:00</p>
+                </div>
+                <div class="rounded-xl border border-white/5 bg-white/[0.03] px-3 py-4">
+                    <p class="text-primary text-xl sm:text-2xl font-bold">6+</p>
+                    <p class="text-[10px] sm:text-xs uppercase tracking-wider text-white/45 mt-1">Noites por semana</p>
+                </div>
+                <div class="rounded-xl border border-white/5 bg-white/[0.03] px-3 py-4">
+                    <p class="text-primary text-xl sm:text-2xl font-bold">100%</p>
+                    <p class="text-[10px] sm:text-xs uppercase tracking-wider text-white/45 mt-1">Consumo no local</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SOBRE / EXPERIÊNCIA & SERVIÇOS ============ -->
+    <section id="sobre" class="py-20 sm:py-28 bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+
+            <!-- título da secção -->
+            <div class="max-w-2xl">
+                <p class="text-primary text-xs font-semibold uppercase tracking-[0.25em]">Sobre</p>
+                <h2 class="mt-3 text-2xl sm:text-4xl font-extrabold tracking-tight">
+                    Uma noite completa, num só lugar
+                </h2>
+                <p class="mt-4 text-white/60 leading-relaxed">
+                    No Las Vegas, a cozinha, o bar e o palco dividem o mesmo espaço. Jantar bem,
+                    beber bem e terminar a noite a rir ou a cantar — sem sair da mesa.
+                </p>
+            </div>
+
+            <!-- cartões -->
+            <div id="menu-bar" class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 scroll-mt-20">
+
+                <!-- Cartão 1 -->
+                <article class="group rounded-2xl border border-white/5 bg-dark-lighter overflow-hidden hover:border-primary/40 transition-colors">
+                    <img src="Galeria/Restaurante%20&%20Gastronomia/932476322_17912707506666495_9028669837071819004_n.jpg" alt="Restaurante & Gastronomia" class="w-full h-48 object-cover">
+                    <div class="p-7">
+                        <h3 class="text-lg font-bold">Restaurante & Gastronomia</h3>
+                        <p class="mt-2 text-sm text-white/55 leading-relaxed">
+                            Pratos saborosos, petiscos e refeições pensados para amigos e família,
+                            num ambiente acolhedor.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Cartão 2 -->
+                <article class="group rounded-2xl border border-white/5 bg-dark-lighter overflow-hidden hover:border-primary/40 transition-colors">
+                    <img src="Galeria/Bar%20&%20Coquetelaria/856082478_1553723586778208_4622218783143870657_n.jpeg" alt="Bar & Coquetelaria" class="w-full h-48 object-cover">
+                    <div class="p-7">
+                        <h3 class="text-lg font-bold">Bar & Coquetelaria</h3>
+                        <p class="mt-2 text-sm text-white/55 leading-relaxed">
+                            Cocktails exclusivos, cerveja gelada e bebidas premium para acompanhar
+                            a sua noite.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Cartão 3 -->
+                <article class="group rounded-2xl border border-white/5 bg-dark-lighter overflow-hidden hover:border-primary/40 transition-colors">
+                    <img src="Galeria/Noites%20de%20Eventos%20&%20Humor/dffsgdf.jpeg" alt="Noites de Eventos & Humor" class="w-full h-48 object-cover">
+                    <div class="p-7">
+                        <h3 class="text-lg font-bold">Noites de Eventos & Humor</h3>
+                        <p class="mt-2 text-sm text-white/55 leading-relaxed">
+                            Espectáculos <span class="text-white/80">“Rir em Las Vegas”</span>, noites de
+                            karaoke e DJs aos fins de semana.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PRÓXIMOS EVENTOS ============ -->
+    <section id="eventos" class="py-20 sm:py-28 bg-dark-lighter border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+                <div class="max-w-2xl">
+                    <p class="text-primary text-xs font-semibold uppercase tracking-[0.25em]">Agenda</p>
+                    <h2 class="mt-3 text-2xl sm:text-4xl font-extrabold tracking-tight">Próximos Eventos</h2>
+                    <p class="mt-4 text-white/60 leading-relaxed">
+                        Confirme a data da sessão e garanta o seu lugar. Lugares limitados.
+                    </p>
+                </div>
+                <p class="shrink-0 text-sm text-white/50 border border-white/10 rounded-full px-4 py-2">
+                    Seg–Qui 10:00–22:00 · Sex–Dom 10:00–01:00
+                </p>
+            </div>
+
+            <!-- cartões de evento -->
+            <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+                <!-- Evento 1 -->
+                <article class="flex flex-col rounded-2xl border border-white/5 bg-dark overflow-hidden hover:border-primary/40 transition-colors">
+                    <img src="Pr%C3%B3ximos%20Eventos/1%E2%80%A2%20Anivers%C3%A1rio%20Las%20Vegas%20(S%C3%A1b%2C%2019%20Dez).jpg" alt="Aniversário Las Vegas" class="w-full h-48 object-cover">
+                    <div class="p-7">
+                        <div class="flex items-center gap-3">
+                            <div class="text-center leading-none px-3 py-2 rounded-lg bg-primary/15 text-primary">
+                                <span class="block text-[10px] uppercase tracking-widest">Sáb</span>
+                                <span class="block text-xl font-bold mt-0.5">19</span>
+                            </div>
+                            <div class="text-sm text-white/60">
+                                <span class="block font-semibold text-white">20:00</span>
+                                <span class="block">Sala principal</span>
+                            </div>
+                        </div>
+                        <h3 class="mt-5 text-lg font-bold">Aniversário Las Vegas</h3>
+                        <p class="mt-2 text-sm text-white/55 leading-relaxed">
+                            Celebre connosco a noite de aniversário do Las Vegas. Música, animação e surpresas.
+                        </p>
+                        <a href="https://wa.me/244976441600?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20mesa%20para%20o%20Anivers%C3%A1rio%20Las%20Vegas%20(S%C3%A1bado%2C%2019%20Dez)%20%C3%A0s%2020%3A00."
+                           target="_blank" rel="noopener"
+                           class="mt-6 inline-flex items-center justify-center gap-2 border border-primary/50 text-primary hover:bg-primary hover:text-white transition-colors px-5 py-3 rounded-full text-sm font-semibold">
+                            Garantir Lugar
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Evento 2 -->
+                <article class="flex flex-col rounded-2xl border border-white/5 bg-dark overflow-hidden hover:border-primary/40 transition-colors">
+                    <img src="Pr%C3%B3ximos%20Eventos/Noite%20de%20Karaoke-%20Todas%20as%20quintas%20feiras.jpg" alt="Noite de Karaoke" class="w-full h-48 object-cover">
+                    <div class="p-7">
+                        <div class="flex items-center gap-3">
+                            <div class="text-center leading-none px-3 py-2 rounded-lg bg-primary/15 text-primary">
+                                <span class="block text-[10px] uppercase tracking-widest">Qui</span>
+                                <span class="block text-xl font-bold mt-0.5">Todas</span>
+                            </div>
+                            <div class="text-sm text-white/60">
+                                <span class="block font-semibold text-white">21:00</span>
+                                <span class="block">Palco do bar</span>
+                            </div>
+                        </div>
+                        <h3 class="mt-5 text-lg font-bold">Noite de Karaoke</h3>
+                        <p class="mt-2 text-sm text-white/55 leading-relaxed">
+                            Todas as quintas-feiras. Palco livre, microfone na mão — cante os seus favoritos.
+                        </p>
+                        <a href="https://wa.me/244976441600?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20mesa%20para%20a%20Noite%20de%20Karaoke%20(Quinta-feira)%20%C3%A0s%2021%3A00."
+                           target="_blank" rel="noopener"
+                           class="mt-6 inline-flex items-center justify-center gap-2 border border-primary/50 text-primary hover:bg-primary hover:text-white transition-colors px-5 py-3 rounded-full text-sm font-semibold">
+                            Garantir Lugar
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Evento 3 -->
+                <article class="flex flex-col rounded-2xl border border-white/5 bg-dark overflow-hidden hover:border-primary/40 transition-colors">
+                    <img src="Pr%C3%B3ximos%20Eventos/Sabado%20com%20DJ%20Pedjone%20%20(S%C3%A1b%2C%2019%20Dez).jpg" alt="Sábado com DJ Pedjone" class="w-full h-48 object-cover">
+                    <div class="p-7">
+                        <div class="flex items-center gap-3">
+                            <div class="text-center leading-none px-3 py-2 rounded-lg bg-primary/15 text-primary">
+                                <span class="block text-[10px] uppercase tracking-widest">Sáb</span>
+                                <span class="block text-xl font-bold mt-0.5">19</span>
+                            </div>
+                            <div class="text-sm text-white/60">
+                                <span class="block font-semibold text-white">23:00</span>
+                                <span class="block">Pista de dança</span>
+                            </div>
+                        </div>
+                        <h3 class="mt-5 text-lg font-bold">Sábado com DJ Pedjone</h3>
+                        <p class="mt-2 text-sm text-white/55 leading-relaxed">
+                            O melhor som para dançar até às 01:00. Cocktails, energia e pista cheia.
+                        </p>
+                        <a href="https://wa.me/244976441600?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20mesa%20para%20o%20S%C3%A1bado%20com%20DJ%20Pedjone%20(S%C3%A1bado%2C%2019%20Dez)%20%C3%A0s%2023%3A00."
+                           target="_blank" rel="noopener"
+                           class="mt-6 inline-flex items-center justify-center gap-2 border border-primary/50 text-primary hover:bg-primary hover:text-white transition-colors px-5 py-3 rounded-full text-sm font-semibold">
+                            Garantir Lugar
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- nota -->
+            <p class="mt-8 text-xs text-white/40 leading-relaxed">
+                Datas e artistas sujeitos a alteração. Confirme a agenda pelo WhatsApp antes de se deslocar.
+            </p>
+        </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO & HORÁRIO ============ -->
+    <section id="localizacao" class="py-20 sm:py-28 bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 grid gap-10 lg:grid-cols-2 lg:items-center">
+
+            <!-- informação -->
+            <div>
+                <p class="text-primary text-xs font-semibold uppercase tracking-[0.25em]">Onde estamos</p>
+                <h2 class="mt-3 text-2xl sm:text-4xl font-extrabold tracking-tight">Localização &amp; Horário</h2>
+
+                <!-- Endereço -->
+                <div class="mt-8 rounded-2xl border border-white/5 bg-dark-lighter p-6 flex gap-4">
+                    <div class="shrink-0 w-11 h-11 rounded-xl bg-primary/15 flex items-center justify-center text-primary">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div>
+                        <p class="text-sm text-white/50">Endereço</p>
+                        <p class="mt-1 font-semibold leading-relaxed">
+                            Depois da Ponte de Betão, Via Expresso Cacuaco-Sequele, Luanda
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Horário -->
+                <div class="mt-4 rounded-2xl border border-white/5 bg-dark-lighter p-6">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="shrink-0 w-11 h-11 rounded-xl bg-primary/15 flex items-center justify-center text-primary">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div>
+                            <p class="text-sm text-white/50">Horário de funcionamento</p>
+                            <p class="mt-1 font-semibold text-primary">Fim de semana e Eventos: Aberto até à 01:00</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3 text-sm">
+                        <div class="flex justify-between py-2 border-b border-white/5">
+                            <span class="text-white/60">Segunda – Quinta</span>
+                            <span class="font-semibold text-white">10:00 – 22:00</span>
+                        </div>
+                        <div class="flex justify-between py-2 border-b border-white/5">
+                            <span class="text-white/60">Sexta-feira</span>
+                            <span class="font-semibold text-white">10:00 – 01:00</span>
+                        </div>
+                        <div class="flex justify-between py-2 border-b border-white/5">
+                            <span class="text-white/60">Sábado</span>
+                            <span class="font-semibold text-white">10:00 – 01:00</span>
+                        </div>
+                        <div class="flex justify-between py-2">
+                            <span class="text-white/60">Domingo</span>
+                            <span class="font-semibold text-white">10:00 – 01:00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contacto -->
+                <div class="mt-4 rounded-2xl border border-white/5 bg-dark-lighter p-6 flex gap-4">
+                    <div class="shrink-0 w-11 h-11 rounded-xl bg-primary/15 flex items-center justify-center text-primary">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 6c0-1 1-2 2-2h2l2 5-2 1.5a12 12 0 0 0 5.5 5.5L15 14l5 2v2c0 1-1 2-2 2A15 15 0 0 1 4 6Z" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div>
+                        <p class="text-sm text-white/50">Reservas e contacto directo</p>
+                        <a href="tel:+244976441600" class="mt-1 block font-semibold hover:text-primary transition-colors">
+                            +244 976 441 600
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+<!-- mapa -->
+            <div class="rounded-2xl overflow-hidden border border-white/5 h-72 sm:h-96 lg:h-full min-h-[320px] bg-dark-lighter">
+                <iframe
+                    title="Mapa — Las Vegas Restaurante & Bar"
+                    src="https://www.google.com/maps?q=Las+Vegas+Restaurante+e+Bar+Cacuaco+Luanda&output=embed"
+                    class="w-full h-full border-0 grayscale-[0.35] contrast-[1.1]"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="border-t border-white/5 bg-dark-lighter">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+
+            <div class="grid gap-10 md:grid-cols-2">
+<!-- marca -->
+                <div>
+                    <div class="flex items-center gap-2">
+                        <img src="Logo/2026, 03_52_13 PM.png" alt="Las Vegas Restaurante & Bar" class="h-10 w-auto">
+                        <div class="leading-tight">
+                            <span class="block font-bold tracking-wide">LAS VEGAS</span>
+                            <span class="block text-[10px] uppercase tracking-[0.2em] text-white/50">Restaurante & Bar</span>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-sm text-white/50 leading-relaxed max-w-xs">
+                        Gastronomia, bar e entertainimento em Cacuaco, Luanda.
+                    </p>
+                </div>
+
+                <!-- contactos -->
+                <div class="md:col-span-2">
+                    <h3 class="text-sm font-semibold uppercase tracking-wider text-white/80">Contactos</h3>
+                    <ul class="mt-4 space-y-2 text-sm text-white/55">
+                        <li>
+                            <a href="tel:+244976441600" class="hover:text-primary transition-colors">
+                                +244 976 441 600
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/244976441600?text=Ol%C3%A1!%20Gostaria%20de%20obter%20informa%C3%A7%C3%B5es%20sobre%20reservas%20e%20pr%C3%B3ximos%20eventos%20no%20Las%20Vegas%20Restaurante%20%26%20Bar."
+                               target="_blank" rel="noopener"
+                               class="hover:text-primary transition-colors">WhatsApp — Reservas</a>
+                        </li>
+                        <li class="pt-1 text-white/40">Depois da Ponte de Betão, Via Expresso Cacuaco-Sequele, Luanda</li>
+                        <li class="text-white/40">Seg–Qui 10:00–22:00 · Sex–Dom 10:00–01:00</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- barra inferior -->
+            <div class="mt-10 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/40">
+                <p>&copy; <span id="ano">2026</span> Las Vegas Restaurante &amp; Bar. Todos os direitos reservados.</p>
+                <p>Consumo no local · Sem entrega ao domicílio</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- botão flutuante WhatsApp -->
+    <a href="https://wa.me/244976441600?text=Ol%C3%A1!%20Gostaria%20de%20obter%20informa%C3%A7%C3%B5es%20sobre%20reservas%20e%20pr%C3%B3ximos%20eventos%20no%20Las%20Vegas%20Restaurante%20%26%20Bar."
+       target="_blank" rel="noopener" aria-label="Falar no WhatsApp"
+       class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1eb856] transition-colors flex items-center justify-center shadow-2xl">
+        <svg class="w-7 h-7 fill-white" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7A9.82 9.82 0 0 0 12.04 2Zm0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.25 8.23a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23Zm-2.6 4.1c-.2 0-.52.07-.79.37s-.87.85-.87 2.07.89 2.4 1.02 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.21-.17-.44-.29s-1.47-.72-1.7-.81c-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.13-1.04-.39-1.98-1.23-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.09-.16.04-.31-.02-.43-.06-.12-.55-1.35-.76-1.84-.2-.48-.4-.42-.55-.42l-.47-.01Z"/></svg>
+    </a>
+
+    <script>
+        // ============ Menu mobile ============
+        const btnMenu   = document.getElementById('btn-menu');
+        const menuMobile = document.getElementById('menu-mobile');
+
+        btnMenu.addEventListener('click', () => {
+            const aberto = menuMobile.classList.toggle('hidden') === false;
+            btnMenu.setAttribute('aria-expanded', String(aberto));
+        });
+
+        // fecha o menu ao clicar num link
+        menuMobile.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuMobile.classList.add('hidden');
+                btnMenu.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // ============ Header com fundo ao fazer scroll ============
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('bg-transparent', window.scrollY < 40);
+            header.classList.toggle('bg-dark/90', window.scrollY >= 40);
+            header.classList.toggle('border-b', window.scrollY >= 40);
+        }, { passive: true });
+
+        // ============ Ano no footer ============
+        document.getElementById('ano').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
